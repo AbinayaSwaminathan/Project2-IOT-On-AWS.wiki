@@ -16,10 +16,8 @@ AWS IoT Core provides automated configuration and authentication upon a deviceâ€
 
 The Message Broker is a high throughput publish/subscribe (pub/sub) message broker that securely transmits messages to and from all of your IoT devices and applications with low latency. AWS IoT Core supports devices and clients that use the MQTT and the MQTT over WSS protocols to pub/sub to messages and devices and clients that use the HTTPS protocol to publish messages.
 
-aws_iot
+![112119228-69aabc00-8b7a-11eb-978f-24645bf7016c](https://user-images.githubusercontent.com/79540472/113371151-83869480-931a-11eb-9764-ee4ba14b387b.png)
 
 2.1 AWS IoT Core in our Project:
-
-
 
 In our project, we have pushed and stored our DHT sensor data on the AWS cloud.
